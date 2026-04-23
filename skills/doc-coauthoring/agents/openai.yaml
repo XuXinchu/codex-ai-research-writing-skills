@@ -1,0 +1,6 @@
+interface:
+  display_name: "Doc Coauthoring"
+  short_description: "Collaborative staged writing workflow"
+  default_prompt: "Use $doc-coauthoring to help me draft the Introduction section."
+policy:
+  allow_implicit_invocation: true

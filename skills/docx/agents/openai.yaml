@@ -1,0 +1,6 @@
+interface:
+  display_name: "DOCX"
+  short_description: "Create and edit Word documents"
+  default_prompt: "Use $docx to fill this journal Word template with my manuscript content."
+policy:
+  allow_implicit_invocation: true

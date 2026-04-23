@@ -1,0 +1,6 @@
+interface:
+  display_name: "Canvas Design"
+  short_description: "Create static visual designs and concept figures"
+  default_prompt: "Use $canvas-design to design a clean concept figure for this method."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "ML Paper Writing"
+  short_description: "Draft and prepare top-conference ML papers"
+  default_prompt: "Use $ml-paper-writing to draft this paper for ICLR from the repo notes and results."
+policy:
+  allow_implicit_invocation: true

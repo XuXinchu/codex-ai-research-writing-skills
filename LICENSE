@@ -1,0 +1,17 @@
+# License
+
+This repository contains mixed-license material.
+
+- Original adapter files, wrapper skills, and repository documentation are released under the MIT License by the repository contributors.
+- Third-party adapted skills remain under their upstream licenses as documented in `THIRD_PARTY_NOTICES.md`.
+- No license is granted here for upstream materials that were not copied because their license was proprietary, missing, or unclear.
+
+MIT License
+
+Copyright (c) 2026 repository contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of the original adapter files and associated documentation files in this repository to deal in those files without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of those files, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the original adapter files.
+
+THE ORIGINAL ADAPTER FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE ORIGINAL ADAPTER FILES OR THE USE OR OTHER DEALINGS IN THE ORIGINAL ADAPTER FILES.

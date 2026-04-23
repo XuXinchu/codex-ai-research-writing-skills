@@ -1,0 +1,6 @@
+interface:
+  display_name: "arXiv Translator"
+  short_description: "Translate arXiv papers into Chinese"
+  default_prompt: "Use $arxiv-translator to translate this arXiv paper into Chinese."
+policy:
+  allow_implicit_invocation: true

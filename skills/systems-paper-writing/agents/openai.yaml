@@ -1,0 +1,6 @@
+interface:
+  display_name: "Systems Paper Writing"
+  short_description: "Structure and polish systems conference papers"
+  default_prompt: "Use $systems-paper-writing to outline this NSDI paper from the project results."
+policy:
+  allow_implicit_invocation: true

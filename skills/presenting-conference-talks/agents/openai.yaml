@@ -1,0 +1,6 @@
+interface:
+  display_name: "Conference Talks"
+  short_description: "Turn research papers into conference talks"
+  default_prompt: "Use $presenting-conference-talks to prepare slides and speaker notes from this paper."
+policy:
+  allow_implicit_invocation: true
